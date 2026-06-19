@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+  <title>Dr.ゆうの週刊処方箋</title>
+  <link>https://note.com/doctor_yu</link>
+  <language>ja</language>
+  <itunes:author>Dr.ゆう</itunes:author>
+  <description>内科医のDr.ゆうが、医療・テクノロジー・働き方について週1回お届けするPodcastです。難しいテーマも、現場を知る医師の目線でわかりやすく。noteでも記事を発信中。</description>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="Health &amp; Fitness">
+    <itunes:category text="Medicine"/>
+  </itunes:category>
+  <itunes:image href="https://residoctor-general.github.io/dr-yu-hosting/podcast/cover.jpg"/>
+
+  <!-- 新エピソードはこの下に <item> を1つ追加する -->
+  <!--
+  <item>
+    <title>#001 医師がカルテを書けない理由——AIが解決する医療現場のリアル</title>
+    <description>今週のテーマは「医師がカルテを書けない理由」。...</description>
+    <enclosure url="https://residoctor-general.github.io/dr-yu-hosting/podcast/episodes/ep001/audio.mp3" length="0" type="audio/mpeg"/>
+    <guid>ep001</guid>
+    <pubDate>Mon, 22 Jun 2026 09:00:00 +0900</pubDate>
+    <itunes:duration>00:00</itunes:duration>
+  </item>
+  -->
+</channel>
+</rss>
